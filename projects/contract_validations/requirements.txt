@@ -1,0 +1,7 @@
+selenium
+requests
+PyPDF2
+tqdm
+webdriver-manager
+# Optionally, for ML-based bias checks:
+# transformers
