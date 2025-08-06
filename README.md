@@ -1,45 +1,54 @@
-# Kalshi - Market Analysis & Visualization
+### **Benefits of the CTH/EVEI Framework for Kalshi**
 
-This repository serves as a collection of analyses and visualizations produced by members of [Kalshi](https://kalshi.com/)'s community, using public market data.
+```bash
+🧩 This code utilizes the theoretical framework and mechanisms from https://github.com/AlejoMalia/CTHmodules
+``````
 
-If you have anything you'd like to contribute, please open a PR and a member of the team will assist in merging your changes. If possible, follow the directory structure established by existing projects.
+The `Comprehensive Eventual Valuation Structure (EVEI)` and `Tetrasociohistorical Context (CTH)` theoretical framework offers key benefits by **integrating a deep contextual analysis** with Kalshi's event-based prediction markets. This innovative system is designed to systematically quantify events, combining socio-historical, political, and economic factors to generate more precise and robust predictions.
 
-## Background
+I am currently seeking projects to demonstrate the value of this framework, and I propose this enhancement for Kalshi with **the goal of optimizing its predictions**. By bringing them closer to reality through an enriched analysis, this system overcomes the limitations of estimations based on insufficient data. By incorporating `CTH/EVEI`, Kalshi can improve the accuracy of its markets, identify arbitrage opportunities, and provide users with more valuable information for their decision-making.
 
-Kalshi is a CFTC regulated exchange for [event contracts](https://kalshi.com/learn/what-is-event-contract) which asks yes or no questions about the future. For example, Kalshi lists contracts on [future interest rates](https://kalshi.com/events/economics), weather events, and scientific discoveries.
+##### Key Features of the CTH/EVEI Module for Kalshi
 
-As every trader is incentivized to price contracts accurately, the markets become valuable forecasting tools. Projects in this repo try to leverage this data to learn about the future.
+- 🔍 **CTH Contextual Analysis**: Integrates sociohistorical, political, and economic factors for precise event prediction.  
+- 📊 **EVEI Event Quantification**: Computes event significance to prioritize high-impact markets.  
+- ⚖️ **Market Consensus Comparison**: Identifies prediction-market discrepancies for arbitrage opportunities.  
+- 📈 **Surprise Metrics**: Quantifies prediction accuracy against actual outcomes for market efficiency analysis.  
+- 💾 **Robust API Integration & Data Export**: Supports Kalshi API with error handling and CSV result export.
 
-## Getting Started
+---
+#### **Enhanced Contextual (CTH) Prediction**
 
-If you'd like to run any of these scripts yourself, or build your own, please start by skimming Kalshi's [API documentation](https://trading-api.readme.io/reference/getting-started). Before following the project-specific steps below, please perform the following steps:
-
-1. Install requirements
-
-* [Python 3.11](https://docs.python.org/3/whatsnew/3.11.html)
-* [Pip](https://pip.pypa.io/en/stable/installation/)
-
-2. Run `pip3 install -r requirements.txt`
-
-3. Create an account Kalshi.
-
-4. Create the file `client/credentials.yaml` with the following format:
-
-```
-username: [[kalshi-username]]
-password: [[kalshi-password]]
-```
-
-Note that this file is GitIgnored, to prevent accidental commits.
+* **CTH Contextual Score:** The model uses a formula that combines **socio-historical, political, and economic** factors to generate a contextual score. This allows Kalshi to move beyond market prices, incorporating external qualitative data to enrich its predictions.
+* **Benefit for Kalshi:** It provides a systematic framework for **adjusting market consensus** with contextual data. This can lead to greater prediction accuracy, helping users make more informed decisions.
 
 
-## Projects
+####  Quantification of Event Importance (EVEI)
 
-### Market Surprise Calculator
-Explores how Kalshi markets can be used to measure market conensus.
-Builds a simplified calculator that predicts S&P changes given a CPI forecast.
+* **EVEI Score:** This value is calculated as a function of the CTH score, measuring an event's relevance or potential impact. A high EVEI indicates a more significant event.
+* **Benefit for Kalshi:** It allows the platform to **prioritize markets** and highlight high-impact events for users, which can boost trading volume and improve the user experience.
 
-Please note: This calculator should be treated purely as an educational tool, and
-its outputs are not investment advice.
 
-### Oscars 2023 Predictions ([OSCARPIC-23](https://kalshi.com/events/OSCARPIC-23))
+#### Comparison with Market Consensus
+
+* **CTH - Kalshi Difference:** The framework compares the CTH prediction with Kalshi's market consensus. This highlights discrepancies between the contextual model and market perception.
+* **Benefit for Kalshi:** It serves as a tool for **identifying potential arbitrage opportunities** for traders. The platform could use these differences to adjust its pricing algorithms or offer premium analytics.
+
+
+#### Surprise Evaluation
+
+* **CTH Surprise vs. Kalshi Surprise:** The code calculates the difference between an event's actual value and the predictions from both the CTH model and the Kalshi consensus.
+* **Benefit for Kalshi:** This is a valuable metric for **evaluating market accuracy**. Kalshi can use this data to analyze collective biases, improve user trust, and generate post-event reports.
+
+
+#### Automation and Scalability
+
+* **Integration with Kalshi's API:** The code is designed to integrate with the API, enabling **automated CTH/EVEI analysis in real-time**.
+* **Benefit for Kalshi:** Automation reduces manual effort and allows the platform to offer contextual analysis as an **additional service**, improving system scalability to handle multiple markets and events simultaneously.
+
+
+#### Strategic Applications
+
+* **Improved User Experience:** CTH and EVEI scores can be integrated into the Kalshi interface to provide users with extra information on event context and relevance.
+* **Market Optimization:** Kalshi can use CTH/EVEI to design new markets based on high-relevance events or adjust pricing spreads in markets with high uncertainty.
+* **Post-Event Analysis:** "Surprise" values can be used to generate reports, helping Kalshi assess market efficiency and communicate it to users.
